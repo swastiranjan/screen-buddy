@@ -31,3 +31,9 @@ After any change, reload the extension on `chrome://extensions` and reopen the p
 | `content.js` | Draws the buddy and plays the animations |
 | `background.js` | Closes the tab and estimates the tab's position |
 | `buddy.png` | The character artwork |
+
+
+
+https://github.com/user-attachments/assets/2bea273b-9d56-44dd-a603-082d03ba63a0
+
+
