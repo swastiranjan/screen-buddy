@@ -1,4 +1,4 @@
-# Screen Buddy 🐾
+# Screen Buddy 
 
 A tiny cartoon buddy that lives in the corner of your browser. Open a distracting site (Instagram by default) and she gets angry, hops up to your tab, says bye, and closes it.
 
