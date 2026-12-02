@@ -32,8 +32,8 @@ After any change, reload the extension on `chrome://extensions` and reopen the p
 | `background.js` | Closes the tab and estimates the tab's position |
 | `buddy.png` | The character artwork |
 
+## Demo
+https://github.com/user-attachments/assets/92fe73ab-c0c2-458e-bfa1-bb0828bd3de8
 
-
-https://github.com/user-attachments/assets/2bea273b-9d56-44dd-a603-082d03ba63a0
 
 
